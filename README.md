@@ -3,7 +3,7 @@
 Reconciles a purchase register against GSTR-2B, screens line items for blocked credit under
 Section 17(5) of the CGST Act, and drafts vendor follow-ups. Built with Python and Streamlit.
 
-**Live app:** not deployed yet.
+**Live app:** https://gstr2b-itc-copilot.streamlit.app
 
 ## Try it
 
